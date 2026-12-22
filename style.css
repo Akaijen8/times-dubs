@@ -260,6 +260,7 @@ body {
 }
 
 footer {
+  margin-bottom: 2dvh;
   position: absolute;
   width: 100%;
   z-index: 4;
